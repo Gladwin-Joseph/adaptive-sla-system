@@ -1,0 +1,13 @@
+{
+  "name": "adaptation-controller",
+  "version": "1.0.0",
+  "description": "MAPE-K Plan+Execute: self-healing adaptation controller",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "axios": "^1.6.7"
+  }
+}

@@ -1,0 +1,42 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+.mvn/
+mvnw
+mvnw.cmd
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Node.js
+node_modules/
+package-lock.json
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Hardhat
+smart-contracts/artifacts/
+smart-contracts/cache/
+smart-contracts/deployment.json
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log

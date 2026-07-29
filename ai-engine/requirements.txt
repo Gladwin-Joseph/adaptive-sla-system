@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+kafka-python-ng
+scikit-learn
+numpy
+pandas
+pydantic
+python-json-logger
+tensorflow
