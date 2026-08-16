@@ -32,7 +32,7 @@ services:
     networks:
       - sla-network
 
-  # Kafka UI - so you can visually see topics and messages
+  # Kafka UI
   kafka-ui:
     image: provectuslabs/kafka-ui:latest
     container_name: kafka-ui
